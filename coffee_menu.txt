@@ -1,0 +1,35 @@
+Welcome to Brew & Bean Coffee House!
+
+☕ Coffee
+- Espresso ............ $2.50
+- Americano ........... $3.00
+- Latte ............... $3.75
+- Cappuccino .......... $3.75
+- Mocha ............... $4.00
+- Cold Brew ........... $4.25
+
+🍵 Teas & Others
+- Chai Latte .......... $3.50
+- Green Tea ........... $2.75
+- Herbal Tea .......... $2.50
+- Hot Chocolate ....... $3.25
+
+🥐 Baked Goods
+- Croissant ........... $2.50
+- Blueberry Muffin .... $2.75
+- Banana Bread ........ $3.00
+- Chocolate Chip Cookie $1.75
+
+🧋 Seasonal Specials
+- Pumpkin Spice Latte (Fall) ........ $4.50
+- Iced Lavender Matcha (Spring) ..... $4.25
+
+📍 Store Hours
+- Monday to Friday: 7:00 AM – 7:00 PM
+- Saturday to Sunday: 8:00 AM – 5:00 PM
+
+📞 Contact Us
+Phone: (123) 456-7890
+Email: hello@brewandbean.com
+
+Thank you for visiting Brew & Bean!
